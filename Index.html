@@ -1,0 +1,378 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="StyleCloth – Premium fashion clothing for modern men and women. Discover trendy, high-quality outfits designed for confidence and comfort." />
+    <meta name="keywords" content="fashion, clothing, trendy clothes, online clothing store, modern fashion, StyleCloth" />
+    <title>StyleCloth | Modern Fashion for You</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+    <style>
+      /* Reset */
+      * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+      }
+      body {
+        font-family: 'Inter', sans-serif;
+        color: #111;
+        background-color: #fff;
+        line-height: 1.6;
+      }
+      a {
+        text-decoration: none;
+        color: inherit;
+      }
+      ul {
+        list-style: none;
+      }
+      img {
+        max-width: 100%;
+        height: auto;
+      }
+
+      /* Layout */
+      .container {
+        max-width: 1200px;
+        margin: 0 auto;
+        padding: 0 20px;
+      }
+
+      /* Header */
+      header {
+        padding: 20px 0;
+        position: sticky;
+        top: 0;
+        background: white;
+        z-index: 100;
+        box-shadow: 0 1px 10px rgba(0, 0, 0, 0.1);
+      }
+      .header-content {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+      }
+      .logo {
+        font-size: 24px;
+        font-weight: 700;
+        color: #111;
+      }
+      .logo span {
+        color: #e74c3c;
+      }
+      nav ul {
+        display: flex;
+        gap: 30px;
+      }
+      nav a {
+        font-weight: 500;
+        transition: color 0.3s;
+      }
+      nav a:hover {
+        color: #e74c3c;
+      }
+
+      /* Hero Section */
+      .hero {
+        padding: 100px 0;
+        text-align: center;
+        background: linear-gradient(135deg, #fdfbfb 0%, #ebedee 100%);
+      }
+      .hero h1 {
+        font-size: 3.5rem;
+        margin-bottom: 20px;
+        color: #111;
+      }
+      .hero p {
+        font-size: 1.2rem;
+        color: #555;
+        max-width: 700px;
+        margin: 0 auto 30px;
+      }
+      .btn {
+        display: inline-block;
+        padding: 12px 30px;
+        background: #e74c3c;
+        color: white;
+        border-radius: 30px;
+        font-weight: 600;
+        transition: all 0.3s;
+      }
+      .btn:hover {
+        background: #c0392b;
+        transform: translateY(-3px);
+        box-shadow: 0 10px 20px rgba(231, 76, 60, 0.3);
+      }
+
+      /* Features */
+      .features {
+        padding: 80px 0;
+        background: white;
+      }
+      .features-grid {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+        gap: 30px;
+        margin-top: 50px;
+      }
+      .feature {
+        text-align: center;
+        padding: 30px;
+        border-radius: 15px;
+        background: #f8f9fa;
+        transition: transform 0.3s;
+      }
+      .feature:hover {
+        transform: translateY(-10px);
+      }
+      .feature h3 {
+        margin: 20px 0;
+        font-size: 1.5rem;
+      }
+      .feature p {
+        color: #666;
+        font-size: 0.95rem;
+      }
+
+      /* Products */
+      .products {
+        padding: 80px 0;
+        background: #f8f9fa;
+      }
+      .section-title {
+        text-align: center;
+        font-size: 2.5rem;
+        margin-bottom: 50px;
+      }
+      .products-grid {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+        gap: 30px;
+      }
+      .product {
+        background: white;
+        border-radius: 15px;
+        overflow: hidden;
+        box-shadow: 0 5px 15px rgba(0, 0, 0, 0.05);
+        transition: transform 0.3s;
+      }
+      .product:hover {
+        transform: translateY(-10px);
+      }
+      .product img {
+        height: 300px;
+        object-fit: cover;
+      }
+      .product-info {
+        padding: 20px;
+      }
+      .product-info h3 {
+        font-size: 1.3rem;
+      }
+      .product-info .price {
+        font-weight: 700;
+        color: #e74c3c;
+        margin: 10px 0;
+      }
+
+      /* CTA */
+      .cta {
+        padding: 100px 0;
+        text-align: center;
+        background: linear-gradient(135deg, #e74c3c 0%, #c0392b 100%);
+        color: white;
+      }
+      .cta h2 {
+        font-size: 2.8rem;
+        margin-bottom: 20px;
+      }
+      .cta p {
+        max-width: 700px;
+        margin: 0 auto 30px;
+        font-size: 1.2rem;
+        opacity: 0.9;
+      }
+      .btn-light {
+        background: white;
+        color: #e74c3c;
+      }
+      .btn-light:hover {
+        background: #f8f9fa;
+        color: #c0392b;
+      }
+
+      /* Footer */
+      footer {
+        padding: 60px 0;
+        background: #111;
+        color: #ddd;
+        text-align: center;
+      }
+      .footer-content {
+        max-width: 600px;
+        margin: 0 auto;
+      }
+      .footer-content h3 {
+        font-size: 1.8rem;
+        margin-bottom: 20px;
+      }
+      .socials {
+        margin: 20px 0;
+        display: flex;
+        justify-content: center;
+        gap: 20px;
+      }
+      .socials a {
+        font-size: 1.5rem;
+      }
+      .copyright {
+        font-size: 0.9rem;
+        opacity: 0.7;
+      }
+
+      /* Responsive */
+      @media (max-width: 768px) {
+        .header-content {
+          flex-direction: column;
+          gap: 15px;
+        }
+        nav ul {
+          gap: 15px;
+          flex-wrap: wrap;
+          justify-content: center;
+        }
+        .hero h1 {
+          font-size: 2.5rem;
+        }
+        .section-title {
+          font-size: 2rem;
+        }
+        .cta h2 {
+          font-size: 2.2rem;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <!-- Header -->
+    <header>
+      <div class="container">
+        <div class="header-content">
+          <a href="#" class="logo">Style<span>Cloth</span></a>
+          <nav>
+            <ul>
+              <li><a href="#home">Home</a></li>
+              <li><a href="#products">Products</a></li>
+              <li><a href="#about">About</a></li>
+              <li><a href="#contact">Contact</a></li>
+            </ul>
+          </nav>
+        </div>
+      </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+      <div class="container">
+        <h1>Wear Confidence. Live in Style.</h1>
+        <p>Discover premium clothing designed for modern men and women who value quality, comfort, and trendsetting fashion.</p>
+        <a href="#products" class="btn">Shop Now</a>
+      </div>
+    </section>
+
+    <!-- Features -->
+    <section class="features">
+      <div class="container">
+        <h2 class="section-title">Why Choose Us?</h2>
+        <div class="features-grid">
+          <div class="feature">
+            <h3>Quality Fabric</h3>
+            <p>Premium materials that feel great and last longer.</p>
+          </div>
+          <div class="feature">
+            <h3>Trendy Designs</h3>
+            <p>Stay ahead with styles that match the latest fashion.</p>
+          </div>
+          <div class="feature">
+            <h3>Fast Shipping</h3>
+            <p>Get your order delivered in 2-4 business days.</p>
+          </div>
+          <div class="feature">
+            <h3>Eco Friendly</h3>
+            <p>Sustainable production with minimal environmental impact.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Products -->
+    <section class="products" id="products">
+      <div class="container">
+        <h2 class="section-title">Best Sellers</h2>
+        <div class="products-grid">
+          <div class="product">
+            <img src="https://placehold.co/300x400/e74c3c/ffffff?text=Classic+Jacket" alt="Classic Jacket" />
+            <div class="product-info">
+              <h3>Classic Leather Jacket</h3>
+              <p>Timeless design with premium finish.</p>
+              <div class="price">$129.99</div>
+            </div>
+          </div>
+          <div class="product">
+            <img src="https://placehold.co/300x400/3498db/ffffff?text=Blue+Jeans" alt="Blue Jeans" />
+            <div class="product-info">
+              <h3>Premium Blue Jeans</h3>
+              <p>Comfortable fit, perfect for everyday wear.</p>
+              <div class="price">$79.99</div>
+            </div>
+          </div>
+          <div class="product">
+            <img src="https://placehold.co/300x400/2ecc71/ffffff?text=Summer+Dress" alt="Summer Dress" />
+            <div class="product-info">
+              <h3>Summer Floral Dress</h3>
+              <p>Lightweight and elegant for warm days.</p>
+              <div class="price">$89.99</div>
+            </div>
+          </div>
+          <div class="product">
+            <img src="https://placehold.co/300x400/9b59b6/ffffff?text=Smart+Blazer" alt="Smart Blazer" />
+            <div class="product-info">
+              <h3>Smart Office Blazer</h3>
+              <p>Professional look with modern comfort.</p>
+              <div class="price">$149.99</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CTA -->
+    <section class="cta">
+      <div class="container">
+        <h2>New Collection Live Now</h2>
+        <p>Be the first to explore our summer 2025 collection — limited stock, bold styles, unforgettable fashion.</p>
+        <a href="#products" class="btn btn-light">Explore Collection</a>
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+      <div class="container">
+        <div class="footer-content">
+          <h3>StyleCloth</h3>
+          <p>Premium fashion for modern lifestyles. Designed with care, delivered with love.</p>
+          <div class="socials">
+            <a href="#">📘</a>
+            <a href="#">📸</a>
+            <a href="#">🐦</a>
+            <a href="#">▶️</a>
+          </div>
+          <div class="copyright">
+            &copy; 2025 StyleCloth. All rights reserved.
+          </div>
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>
